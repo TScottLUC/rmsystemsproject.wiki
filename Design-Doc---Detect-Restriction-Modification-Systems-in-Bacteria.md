@@ -32,6 +32,8 @@ If time: Statistical analysis
 
 # Proposed Solution
 
+Main Pipeline:
+
 <img src="https://github.com/TScottLUC/rmsystemsproject/blob/main/RMSystemsPipeline.jpg" width="800">
 
 Statistical Analysis:
