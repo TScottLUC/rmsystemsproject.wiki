@@ -53,4 +53,6 @@ Statistical Analysis:
 | Apr 20        | Finish app note, statistical analysis, extra time for main scripts if needed  | Repo Check 3, Final App Note |
 
 
+Tasks will be assigned on a week-by-week basis and updated in the "Issues" tab of this repo.
+
 **Authors**: Thomas Scott, Anne Jankowski, Matt Loffredo
