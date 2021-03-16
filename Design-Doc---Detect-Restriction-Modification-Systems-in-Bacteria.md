@@ -21,6 +21,7 @@ Results needed for each sequence in a batch run:
 * RM system type
 * Closest sequence
 * What contig of assembly?
+
 If time: Statistical analysis
 * Hypothesis: Strains with recognizable RM system would not have plasmids or prophages
 * Yes/no for RM system and yes/no for plasmids and prophages
