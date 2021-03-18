@@ -43,8 +43,8 @@ Statistical Analysis:
 
 # Milestones
 
-| Week of...    | Tasks         | Deadlines                                         |
-| ------------- | ------------- | ------------------------------------------------- |
+| Week of...    | Thomas      | Matt          | Anne.          | Deadlines                                         |
+| ------------- | ----------- | --------------|----------------|-------------------------------------------------- |
 | Mar 16        | Explore FTP (Sequence and data files), test examples in terminal, work on presentation, start scripts | Repo Check 1 |
 | Mar 23        | Set up BLAST script for multi-FASTA files, create database using script  | Initial Presentation |
 | Mar 30        | Retrieving data files and parsing, work on output, prepare for progress presentation   | 5 Min Progress Presentation |
