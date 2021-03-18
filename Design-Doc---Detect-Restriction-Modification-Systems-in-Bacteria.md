@@ -45,12 +45,10 @@ Statistical Analysis:
 
 | Week of...    | Thomas      | Matt          | Anne          | Deadlines                                         |
 | ------------- | ----------- | --------------|----------------|------------------------------------------------- |
-| Mar 16        | Start RebaseBlast.py script, made pipeline & statistical analysis flowcharts, explore FTP (Sequence and data files) | Create local database, research on background information
-| Prepare slides, research on background information | Repo Check 1 |
+| Mar 16        | Start RebaseBlast.py script, made pipeline & statistical analysis flowcharts, explore FTP (Sequence and data files) | Create local database, research on background information| Prepare slides, research on background information | Repo Check 1 |
 | Mar 23        | Set up BLAST script for multi-FASTA files, test examples in terminal | Finalize local database script, test examples in terminal | Finish presentation slides, test examples in terminal  | Initial Presentation |
 | Mar 30        | Prepare for progress presentation, retrieve and parse data files, test small dataset | Research output options in REBASE, prepare for presentation, test small dataset | Test small dataset in terminal, prepare for progress presentation | 5 Min Progress Presentation |
-| Apr 6         | Run both scripts together, start on app note draft | Run both scripts together, start on app note draft
- | Run both scripts together, start on app note draft | Repo Check 2 |
+| Apr 6         | Run both scripts together, start on app note draft | Run both scripts together, start on app note draft | Run both scripts together, start on app note draft | Repo Check 2 |
 | Apr 13        | Work on app note, start statistical analysis if time, troubleshoot errors | Work on app note, start statistical analysis if time, troubleshoot errors | Work on app note, start statistical analysis if time, troubleshoot errors | 5 Min Progress Presentation, Rough Draft App Note |
 | Apr 20        | Statistical analysis if time, finish final app note | Statistical analysis if time, finish final app note | Statistical analysis if time, finish final app note | Repo Check 3, Final App Note |
 
