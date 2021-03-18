@@ -55,4 +55,6 @@ Statistical Analysis:
 
 Tasks will be assigned on a week-by-week basis and updated in the "Issues" tab of this repo.
 
+Dependencies: ftp must be installed
+
 **Authors**: Thomas Scott, Anne Jankowski, Matt Loffredo
