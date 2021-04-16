@@ -39,7 +39,7 @@ Main Pipeline:
 
 Statistical Analysis:
 
-<img src="https://github.com/TScottLUC/rmsystemsproject/blob/main/RMSystemsStat.jpg" width="800">
+<img src="https://github.com/TScottLUC/rmsystemsproject/blob/main/UpdatedRMSystemsStat.jpg" width="800">
 
 # Milestones
 
