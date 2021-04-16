@@ -35,7 +35,7 @@ If time: Statistical analysis
 
 Main Pipeline:
 
-<img src="https://github.com/TScottLUC/rmsystemsproject/blob/main/RMSystemsPipeline.jpg" width="800">
+<img src="https://github.com/TScottLUC/rmsystemsproject/blob/main/UpdatedRMSystemsPipeline.jpg" width="800">
 
 Statistical Analysis:
 
