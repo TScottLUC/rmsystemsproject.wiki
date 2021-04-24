@@ -1,6 +1,6 @@
 # Overview
 
-Dr. Putonti and her lab would like to screen hundreds of genomes at a time against REBASE (The Restriction enzyme database), which currently only supports one sequence at a time with a limit of 1,000,000 base pair length. We will be developing a solution that allows batch runs of genomes (via multi-FASTA files/assemblies) against REBASE, providing a report of results. To implement this solution, we will use two Python scripts to automate the process.
+REBASE (the restriction enzyme database) has a BLAST tool, allowing researchers to see what RM systems may be present in their genomes. However, it currently only supports one sequence at a time with a limit of 1,000,000 base pair length. We will be developing a solution that allows batch runs of genomes (via multi-FASTA files/assemblies) against REBASE, providing a report of results. To implement this solution, we will use two Python scripts to automate the process.
 
 The first script will be a “setup” script. This script will retrieve sequence files via FTP from REBASE, using them to create a local BLAST database. Furthermore, it will retrieve the data files that contain information about each enzyme on the database. These files are updated regularly by REBASE and are distributed each month. Therefore, it would be recommended to update the local database and data files when new distributions are made available.
 	
